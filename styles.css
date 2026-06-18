@@ -1,0 +1,156 @@
+:root {
+    --base-hue: 235;
+    --base-chroma: 0.01;
+
+    --dark-text-color: oklch(0.15 var(--base-chroma) var(--base-hue));
+    --dark-secondary-text-color: oklch(0.45 var(--base-chroma) var(--base-hue));
+    --dark-bg: oklch(0.52 var(--base-chroma) var(--base-hue));
+    
+    --light-text-color: oklch(0.99 var(--base-chroma) var(--base-hue));
+    --light-secondary-text-color: oklch(0.93 var(--base-chroma) var(--base-hue));
+    --light-bg: oklch(0.995 var(--base-chroma) var(--base-hue));
+    --light-secondary-bg: oklch(0.98 var(--base-chroma) var(--base-hue));
+
+    --small-font: 0.9rem;
+}
+
+html {
+    font-size: 1rem;
+    font-family: "IBM Plex Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: var(--light-secondary-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: 2rem;
+    margin: 0;
+    /*margin: .5em 0;*/
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.75rem;
+}
+
+h4 {
+    font-size: 1.5rem;
+}
+
+h5 {
+    font-size: 1.25rem;
+}
+
+h6 {
+    font-size: 1rem;
+}
+
+/* Sections */
+
+.lightbg {
+    padding: 2em 2em;
+    background-color: var(--light-bg);
+    color: var(--dark-secondary-text-color);
+}
+
+.lightbg h1, .lightbg h2, .lightbg h3, .lightbg h4, .lightbg h5, .lightbg h6 {
+    color: var(--dark-text-color);
+}
+
+.darkbg {
+    padding: 2em 2em;
+    background-color: var(--dark-bg);
+    color: var(--light-secondary-text-color);
+}
+
+.darkbg h1, .darkbg h2, .darkbg h3, .darkbg h4, .darkbg h5, .darkbg h6 {
+    color: var(--light-text-color);
+}
+
+
+/* Specific */
+
+.banner {
+    width: 100%;
+    height: 300px;
+    background-image: url("images/banner.jpg");
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    background-size: 100% 300%;
+}
+
+.content {
+    display: flex;
+    padding: 0 16em;
+    margin-top: 2em;
+}
+
+.content .left {
+    width: 350px;
+    padding-right: 4em;
+}
+
+.content .right {
+    box-shadow: 0 0 4px 0px rgba(0, 0, 0, 0.3), 0 0 6px 0px rgba(0, 0, 0, 0.2);
+}
+
+.content .card {
+    padding: 2em 1em;
+    background-color: var(--light-bg);
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 4px 0px rgba(0, 0, 0, 0.3), 0 0 6px 0px rgba(0, 0, 0, 0.2);
+}
+
+.content .card h2 {
+    margin: 0.5em 0;
+}
+
+.content .card p {
+    color: var(--dark-secondary-text-color);
+}
+
+.content .card img {
+    border: 2px solid var(--dark-secondary-text-color);
+    border-radius: 50%;
+    width: 96px;
+    height: 96px;
+    background-color: black;
+}
+
+.content .card a {
+    text-decoration: none;
+    color: var(--dark-text-color);
+}
+
+.content .card .socials {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.research-entry {
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+
+.research-entry * {
+    margin: 0;
+    margin-bottom: 0.5em;
+}
+
+.research-details, .research-description {
+    color: var(--light-secondary-text-color);
+}
+
+.research-details {
+    font-size: var(--small-font);
+}
